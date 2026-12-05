@@ -3,7 +3,7 @@ This Repository contains the three main projects for the CQF certificate.
 A description of the projects follows bellow. Each project has a write up report in pdf format
 and a Jupyter notebook plus possibly some modules
 
-# Projects Contained
+# List of Projects
 
 **Factor models and Black-Litterman portfolio construction**
 
